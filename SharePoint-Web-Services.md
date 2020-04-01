@@ -31,14 +31,16 @@ Create, delete, or update list views in SharePoint Online by using this method.
 ### WebSvcwebpartpages
 To work with Web Parts for customized content use this method.
 Check listed methods that are not available in SharePoint Online:
-•	AssociateWorkflowMarkup
-•	ExecuteProxyUpdates
-•	GetDataFromDataSourceControl
-•	GetFormCapabilityFromDataSourceControl
-•	RemoveWorkflowAssociation
-•	ValidateWorkflowMarkupAndCreateSupportObjects
-•	GetAssemblyMetaData
-WebSvcWebs
+
+* AssociateWorkflowMarkup
+* ExecuteProxyUpdates
+* GetDataFromDataSourceControl
+* GetFormCapabilityFromDataSourceControl
+* RemoveWorkflowAssociation
+* ValidateWorkflowMarkupAndCreateSupportObjects
+* GetAssemblyMetaData
+
+### WebSvcWebs
 To work with sites and subsites enable this method.
 CustomizeCss is not available in SharePoint Online:	
  
